@@ -1,18 +1,22 @@
 # MiddMax Tutorials
 
 ## MIDI Effects
-
+Done:  
 MIDI Monitor (display pitch/velocity)
-MIDI Interval (knobs/sliders/numbers), play transposition interval
-Generating notes (added note by interval)
+MIDI Interval (knobs/sliders/numbers), play transposition interval  
+
+Todo:  
 Generating notes (qlists) 
 Processing with math
 Control by phone
 
-## Audio Effect
+## Audio Effect  
+Done:  
+Pitch Shift  
+
+Todo:  
 Distortion/Filter
 Loop
-Pitch Shift
 Vocoder
 Harmonizer
 
