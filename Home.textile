@@ -3,6 +3,7 @@
 ## MIDI Effects
 MIDI-00a--intro: Quick introduction to program
 MIDI-00b-getting-started: Some basic objects
+MIDI-00c-programming-presentation: More on Max as programming language, and presentation mode
 MIDI-01-monitor: MIDI pitch/velocity monitor
 MIDI-02-interval-controls: demonstrates controls, adds interval to played notes
 MIDI-03-music-machine-simple: first version of algorithmic note generator
