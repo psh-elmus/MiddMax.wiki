@@ -1,28 +1,24 @@
 # MiddMax Tutorials
 
 ## MIDI Effects
-Done:  
-MIDI Monitor (display pitch/velocity)
-MIDI Interval (knobs/sliders/numbers), play transposition interval  
-
-Todo:  
-Generating notes (qlists) 
-Processing with math
-Control by phone
+MIDI-00a--intro: Quick introduction to program
+MIDI-00b-getting-started: Some basic objects
+MIDI-01-monitor: MIDI pitch/velocity monitor
+MIDI-02-interval-controls: demonstrates controls, adds interval to played notes
+MIDI-03-music-machine-simple: first version of algorithmic note generator
+MIDI-04-phone-control: demo TouchOSC as controller
 
 ## Audio Effect  
 Done:  
-Pitch Shift  
+AudioEffect-01-Pitch Shift: very basic pitch shifter.
 
 Todo:  
-Distortion/Filter
-Loop
-Vocoder
-Harmonizer
+Guitar pedal: Loop/distortion/filter
+Vocoder/harmonizer?
+Convolution?
 
 ## MIDI Instrument
 Granular Synthesis
 
 Other plans:
-A sample "guitar pedal" that non-programmers can use as a demo/model. Perhaps looping, distortion, chorus versions?
 A demo using the MakeyMakey just to show an example of Makers. (I own an Arduino, but the Makey Makey is simpler to use, so I thought that'd make a better demo.) I plan to show this to the class Tuesday.
